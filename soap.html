@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luz Essentials | Jabones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans-custom">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="IMG/Logos/LOGO NAV.png" alt="Logo Luz Essentials" class="navbar-logo h-14" />
+                </a>
+                <div class="hidden sm:flex sm:items-center sm:space-x-8">
+                    <a href="index.html"
+                        class="nav-link-animated text-sm font-medium text-[var(--color-text)] hover:text-[var(--color-primary)] transition py-2">Inicio</a>
+                    <a href="soap.html"
+                        class="nav-link-animated text-sm font-medium text-[var(--color-text)] hover:text-[var(--color-primary)] transition py-2">Jabones</a>
+                    <a href="about.html"
+                        class="nav-link-animated text-sm font-medium text-[var(--color-text)] hover:text-[var(--color-primary)] transition py-2">Nosotros</a>
+                    <a href="contacto.html"
+                        class="nav-link-animated text-sm font-medium text-[var(--color-text)] hover:text-[var(--color-primary)] transition py-2">Contacto</a>
+                </div>
+                <div class="sm:hidden">
+                    <button id="mobile-menu-button"
+                        class="p-2 rounded-md text-[var(--color-primary)] hover:bg-[var(--color-secondary)] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--color-primary)]"
+                        aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="sm:hidden hidden bg-white border-t border-[var(--color-secondary)]">
+            <a href="index.html"
+                class="block px-4 py-3 text-base font-medium text-[var(--color-text)] hover:bg-[var(--color-secondary)]">Inicio</a>
+            <a href="soap.html"
+                class="block px-4 py-3 text-base font-medium text-[var(--color-text)] hover:bg-[var(--color-secondary)]">Jabones</a>
+            <a href="about.html"
+                class="block px-4 py-3 text-base font-medium text-[var(--color-text)] hover:bg-[var(--color-secondary)]">Nosotros</a>
+            <a href="contacto.html"
+                class="block px-4 py-3 text-base font-medium text-[var(--color-text)] hover:bg-[var(--color-secondary)]">Contacto</a>
+        </div>
+    </nav>
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-main text-[var(--color-primary)] mb-4 font-extrabold">
+                Nuestros Jabones Holísticos
+            </h1>
+            <p class="text-lg text-[var(--color-text)] mb-12">
+                Una colección de esencias y cuidados. Belleza clásica y artesanal.
+            </p>
+
+            <main class="catalog-grid">
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/ALOE Y MENTA.png" alt="Jabón de Aloe Vera y Menta">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN ALOE VERA Y MENTA</h2>
+                        <p class="card-description">Refrescante y calmante. Ideal para despertar la piel y aliviar el
+                            enrojecimiento gracias a las propiedades regenerativas del aloe.</p>
+                        <div class="card-footer">
+                            <span class="card-price">12,50 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/ALOE Y MENTA.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/ARROZ Y MIEL.png" alt="Jabón de Arroz y Miel">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN ARROZ Y MIEL</h2>
+                        <p class="card-description">Aclarante y nutritivo. El arroz ayuda a unificar el tono de la piel
+                            mientras
+                            la miel aporta una capa extra de protección e hidratación.</p>
+                        <div class="card-footer">
+                            <span class="card-price">13,50 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/ARROZ Y MIEL.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/AVENA.png" alt="Jabón de Avena">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN AVENA</h2>
+                        <p class="card-description">Suavidad para pieles sensibles. La avena limpia sin irritar,
+                            ofreciendo una
+                            exfoliación muy delicada y aliviando picores y rojeces.</p>
+                        <div class="card-footer">
+                            <span class="card-price">12,00 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/AVENA.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/CANELA Y CAFE.png" alt="Jabón de Canela y Café">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN CANELA Y CAFÉ</h2>
+                        <p class="card-description">Activador y anticelulítico. La cafeína estimula la circulación y la
+                            canela
+                            aporta un aroma cálido y propiedades reafirmantes.</p>
+                        <div class="card-footer">
+                            <span class="card-price">14,00 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/CANELA Y CAFE.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/ALOE Y MIEL.png" alt="Jabón de Aloe Vera y Miel">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN ALOE VERA Y MIEL</h2>
+                        <p class="card-description">Máxima hidratación y suavidad. La miel es un humectante natural que
+                            sella la
+                            humedad, dejando una piel elástica y radiante.</p>
+                        <div class="card-footer">
+                            <span class="card-price">13,00 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/ALOE Y MIEL.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/LAVANDA.png" alt="Jabón de Lavanda">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN LAVANDA</h2>
+                        <p class="card-description">El clásico relajante. Calma la mente y el cuerpo, ideal para un baño
+                            nocturno reparador. Propiedades antisépticas suaves.</p>
+                        <div class="card-footer">
+                            <span class="card-price">12,50 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/LAVANDA.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/LIMA LIMON.png" alt="Jabón de Lima Limón">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN LIMA LIMÓN</h2>
+                        <p class="card-description">Estallido cítrico energizante. Limpia y tonifica la piel con su
+                            frescura. Perfecto para empezar el día con vitalidad y buen humor.</p>
+                        <div class="card-footer">
+                            <span class="card-price">13,00 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/LIMA LIMON.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/MARACUYA.png" alt="Jabón de Maracuyá">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN MARACUYÁ</h2>
+                        <p class="card-description">Exótico y seductor. Rico en vitaminas A y C, ofrece una limpieza
+                            suave con
+                            un aroma tropical que calma los sentidos.</p>
+                        <div class="card-footer">
+                            <span class="card-price">13,50 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/MARACUYA.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/NARANJA.png" alt="Jabón de Naranja">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN NARANJA</h2>
+                        <p class="card-description">Revitalizante y luminosidad. El aceite de naranja dulce ilumina la
+                            piel
+                            opaca y estimula la regeneración celular, dejando un aroma dulce.</p>
+                        <div class="card-footer">
+                            <span class="card-price">12,50 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/NARANJA.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/CHOCOLATE HUMECTANTE.png" alt="Jabón de Chocolate Humectante">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN CHOCOLATE HUMECTANTE</h2>
+                        <p class="card-description">Lujo antioxidante. Rico en manteca de cacao, nutre profundamente,
+                            combate
+                            los radicales libres y deja un aroma exquisito en la piel.</p>
+                        <div class="card-footer">
+                            <span class="card-price">14,50 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/CHOCOLATE HUMECTANTE.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/MENTA Y ROMERO.png" alt="Jabón de Menta y Romero">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN MENTA Y ROMERO</h2>
+                        <p class="card-description">Efecto *cooling* y clarificante. Ideal para músculos cansados y para
+                            revitalizar la piel. El romero es un excelente tónico natural.</p>
+                        <div class="card-footer">
+                            <span class="card-price">13,00 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/MENTA Y ROMERO.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/ROMERO.png" alt="Jabón de Romero">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN ROMERO</h2>
+                        <p class="card-description">Purificante y estimulante. Especialmente bueno para pieles grasas o
+                            con
+                            acné. Ayuda a limpiar poros y a mejorar la firmeza de la piel.</p>
+                        <div class="card-footer">
+                            <span class="card-price">12,50 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/ROMERO.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="card-image">
+                        <img src="IMG/Jabones/RUDA Y ROMERO.png" alt="Jabón de Ruda y Romero">
+                    </div>
+                    <div class="card-content">
+                        <h2 class="card-title">JABÓN RUDA Y ROMERO</h2>
+                        <p class="card-description">Tradición y protección. Una combinación conocida por sus propiedades
+                            energéticas y purificadoras. Limpieza profunda y renovación.</p>
+                        <div class="card-footer">
+                            <span class="card-price">13,00 $</span>
+                            <button class="zoom-button" data-image-src="IMG/Jabones/RUDA Y ROMERO.png">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-3.125 0-5.312-2.187T2 8.5q0-3.125 2.188-5.312T9.5 1q3.125 0 5.313 2.188T17 8.5q0 1.05-.35 2.025T15.7 12.3l6.3 6.3zM9.5 14q2.075 0 3.538-1.463T14.5 9.5q0-2.075-1.462-3.537T9.5 4Q7.425 4 5.963 5.463T4.5 9.5q0 2.075 1.463 3.538T9.5 14" />
+                                </svg>
+                            </button>
+                            <button class="buy-button">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <div id="image-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close-button">
+                &times; </button>
+            <img id="modal-image" src="" alt="Vista ampliada del jabón" class="modal-image">
+        </div>
+    </div>
+
+    <footer class="bg-[var(--color-primary)] text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-4 text-sm font-light">© 2025 Luz Essentials. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>

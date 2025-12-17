@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luz Essentials | Contactos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans-custom bg-white">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="IMG/Logos/LOGO NAV.png" alt="Luz Essentials Logo" class="navbar-logo h-14" />
+                </a>
+                <div class="hidden sm:flex sm:items-center sm:space-x-8">
+                    <a href="index.html"
+                        class="nav-link-animated text-sm font-medium text-[var(--color-text)] hover:text-[var(--color-primary)] transition py-2">Inicio</a>
+                    <a href="soap.html"
+                        class="nav-link-animated text-sm font-medium text-[var(--color-text)] hover:text-[var(--color-primary)] transition py-2">Jabones</a>
+                    <a href="about.html"
+                        class="nav-link-animated text-sm font-medium text-[var(--color-text)] hover:text-[var(--color-primary)] transition py-2">Nosotros</a>
+                    <a href="contacto.html"
+                        class="nav-link-animated text-sm font-medium text-[var(--color-primary)] transition py-2 border-b-2 border-[var(--color-primary)]">Contacto</a>
+                </div>
+                <div class="sm:hidden">
+                    <button id="mobile-menu-button"
+                        class="p-2 rounded-md text-[var(--color-primary)] hover:bg-[var(--color-secondary)] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--color-primary)]"
+                        aria-expanded="false">
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="sm:hidden hidden bg-white border-t border-[var(--color-secondary)]">
+            <a href="index.html"
+                class="block px-4 py-3 text-base font-medium text-[var(--color-text)] hover:bg-[var(--color-secondary)]">Inicio</a>
+            <a href="soap.html"
+                class="block px-4 py-3 text-base font-medium text-[var(--color-text)] hover:bg-[var(--color-secondary)]">Jabones</a>
+            <a href="about.html"
+                class="block px-4 py-3 text-base font-medium text-[var(--color-text)] hover:bg-[var(--color-secondary)]">Nosotros</a>
+            <a href="contacto.html"
+                class="block px-4 py-3 text-base font-medium text-[var(--color-primary)] bg-[var(--color-secondary)]">Contacto</a>
+        </div>
+    </nav>
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-main text-[var(--color-primary)] mb-12 font-extrabold text-center">Contáctanos</h2>
+
+            <div class="flex flex-col lg:flex-row gap-12 max-w-6xl mx-auto">
+
+                <div class="lg:w-2/3">
+                    <h3 class="text-3xl font-serif-custom text-[var(--color-primary)] mb-6 font-black">
+                        Queremos Escucharte
+                    </h3>
+                    <p class="text-[var(--color-text)] mb-6 text-lg">
+                        ¿Tienes dudas sobre un ingrediente, un pedido especial o simplemente quieres saludarnos? Usa
+                        este formulario y te responderemos con la luz de la naturaleza.
+                    </p>
+
+                    <form action="#" method="POST" class="space-y-6">
+                        <div class="flex flex-col sm:flex-row gap-6">
+                            <div class="flex-1">
+                                <label for="name" class="block text-sm font-medium text-[var(--color-text)] mb-2">Nombre
+                                    Completo</label>
+                                <input type="text" name="name" id="name" required
+                                    class="form-input-luz focus:ring-4 focus:ring-[var(--color-accent)] focus:border-[var(--color-accent)] focus:shadow-md">
+                            </div>
+                            <div class="flex-1">
+                                <label for="email"
+                                    class="block text-sm font-medium text-[var(--color-text)] mb-2">Email</label>
+                                <input type="email" name="email" id="email" required
+                                    class="form-input-luz focus:ring-4 focus:ring-[var(--color-accent)] focus:border-[var(--color-accent)] focus:shadow-md">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="subject"
+                                class="block text-sm font-medium text-[var(--color-text)] mb-2">Asunto</label>
+                            <select id="subject" name="subject" required
+                                class="form-input-luz focus:ring-4 focus:ring-[var(--color-accent)] focus:border-[var(--color-accent)] focus:shadow-md">
+                                <option value="">Selecciona una opción</option>
+                                <option value="Consulta General">Consulta General</option>
+                                <option value="Pedido al por Mayor">Pedido al por Mayor</option>
+                                <option value="Duda sobre Producto">Duda sobre Producto o Ingrediente</option>
+                                <option value="Sugerencia">Sugerencia/Feedback</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message"
+                                class="block text-sm font-medium text-[var(--color-text)] mb-2">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required
+                                class="form-input-luz focus:ring-4 focus:ring-[var(--color-accent)] focus:border-[var(--color-accent)] focus:shadow-md"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="btn-primary rounded-full px-8 py-3 text-base font-medium shadow-lg hover:shadow-xl transition duration-300">
+                            Enviar Consulta
+                        </button>
+                    </form>
+                </div>
+
+                <div class="lg:w-1/3 p-6 bg-[var(--color-secondary)] rounded-xl shadow-2xl h-fit">
+                    <h3 class="text-3xl font-serif-custom text-[var(--color-primary)] mb-6 font-black">
+                        Conéctate Directamente
+                    </h3>
+
+                    <div class="space-y-5 text-[var(--color-text)] mb-8">
+                        <div class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-[var(--color-accent)] flex-shrink-0 mt-1"
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="currentColor"
+                                    d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2zM20 6l-8 5l-8-5h16zm0 12H4V8l8 5l8-5v10z" />
+                            </svg>
+                            <div>
+                                <p class="font-bold">Email de Soporte</p>
+                                <a href="mailto:hola@luzessentials.com"
+                                    class="text-sm hover:text-[var(--color-primary)] transition">hola@luzessentials.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-[var(--color-accent)] flex-shrink-0 mt-1"
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="currentColor"
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10m4.5 14.5h-5V12h-2v6h7v-1.5zM15 10.5H9V9h6v1.5z" />
+                            </svg>
+                            <div>
+                                <p class="font-bold">Horario de Atención</p>
+                                <p class="text-sm">Lunes a Viernes de 9:00 a 17:00 hrs (GMT-3)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="24" height="24"
+                                viewBox="0 0 48 48">
+                                <path fill="#fff"
+                                    d="M4.868,43.303l2.694-9.835C5.9,30.59,5.026,27.324,5.027,23.979C5.032,13.514,13.548,5,24.014,5c5.079,0.002,9.845,1.979,13.43,5.566c3.584,3.588,5.558,8.356,5.556,13.428c-0.004,10.465-8.522,18.98-18.986,18.98c-0.001,0,0,0,0,0h-0.008c-3.177-0.001-6.3-0.798-9.073-2.311L4.868,43.303z">
+                                </path>
+                                <path fill="#fff"
+                                    d="M4.868,43.803c-0.132,0-0.26-0.052-0.355-0.148c-0.125-0.127-0.174-0.312-0.127-0.483l2.639-9.636c-1.636-2.906-2.499-6.206-2.497-9.556C4.532,13.238,13.273,4.5,24.014,4.5c5.21,0.002,10.105,2.031,13.784,5.713c3.679,3.683,5.704,8.577,5.702,13.781c-0.004,10.741-8.746,19.48-19.486,19.48c-3.189-0.001-6.344-0.788-9.144-2.277l-9.875,2.589C4.953,43.798,4.911,43.803,4.868,43.803z">
+                                </path>
+                                <path fill="#cfd8dc"
+                                    d="M24.014,5c5.079,0.002,9.845,1.979,13.43,5.566c3.584,3.588,5.558,8.356,5.556,13.428c-0.004,10.465-8.522,18.98-18.986,18.98h-0.008c-3.177-0.001-6.3-0.798-9.073-2.311L4.868,43.303l2.694-9.835C5.9,30.59,5.026,27.324,5.027,23.979C5.032,13.514,13.548,5,24.014,5 M24.014,42.974C24.014,42.974,24.014,42.974,24.014,42.974C24.014,42.974,24.014,42.974,24.014,42.974 M24.014,42.974C24.014,42.974,24.014,42.974,24.014,42.974C24.014,42.974,24.014,42.974,24.014,42.974 M24.014,4C24.014,4,24.014,4,24.014,4C12.998,4,4.032,12.962,4.027,23.979c-0.001,3.367,0.849,6.685,2.461,9.622l-2.585,9.439c-0.094,0.345,0.002,0.713,0.254,0.967c0.19,0.192,0.447,0.297,0.711,0.297c0.085,0,0.17-0.011,0.254-0.033l9.687-2.54c2.828,1.468,5.998,2.243,9.197,2.244c11.024,0,19.99-8.963,19.995-19.98c0.002-5.339-2.075-10.359-5.848-14.135C34.378,6.083,29.357,4.002,24.014,4L24.014,4z">
+                                </path>
+                                <path fill="#40c351"
+                                    d="M35.176,12.832c-2.98-2.982-6.941-4.625-11.157-4.626c-8.704,0-15.783,7.076-15.787,15.774c-0.001,2.981,0.833,5.883,2.413,8.396l0.376,0.597l-1.595,5.821l5.973-1.566l0.577,0.342c2.422,1.438,5.2,2.198,8.032,2.199h0.006c8.698,0,15.777-7.077,15.78-15.776C39.795,19.778,38.156,15.814,35.176,12.832z">
+                                </path>
+                                <path fill="#fff" fill-rule="evenodd"
+                                    d="M19.268,16.045c-0.355-0.79-0.729-0.806-1.068-0.82c-0.277-0.012-0.593-0.011-0.909-0.011c-0.316,0-0.83,0.119-1.265,0.594c-0.435,0.475-1.661,1.622-1.661,3.956c0,2.334,1.7,4.59,1.937,4.906c0.237,0.316,3.282,5.259,8.104,7.161c4.007,1.58,4.823,1.266,5.693,1.187c0.87-0.079,2.807-1.147,3.202-2.255c0.395-1.108,0.395-2.057,0.277-2.255c-0.119-0.198-0.435-0.316-0.909-0.554s-2.807-1.385-3.242-1.543c-0.435-0.158-0.751-0.237-1.068,0.238c-0.316,0.474-1.225,1.543-1.502,1.859c-0.277,0.317-0.554,0.357-1.028,0.119c-0.474-0.238-2.002-0.738-3.815-2.354c-1.41-1.257-2.362-2.81-2.639-3.285c-0.277-0.474-0.03-0.731,0.208-0.968c0.213-0.213,0.474-0.554,0.712-0.831c0.237-0.277,0.316-0.475,0.474-0.791c0.158-0.317,0.079-0.594-0.04-0.831C20.612,19.329,19.69,16.983,19.268,16.045z"
+                                    clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-bold">Chat de WhatsApp</p>
+                                <a href="https://wa.me/tunumerodetelefono?text=Hola%20Me%20interesan%20sus%20jabones%20holísticos."
+                                    target="_blank"
+                                    class="text-sm hover:text-[var(--color-primary)] transition">Envíanos un mensaje
+                                    (Respuesta rápida)</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h4
+                        class="text-xl font-serif-custom text-[var(--color-primary)] mb-4 font-extrabold border-t pt-4 border-gray-300">
+                        Sigue la Luz
+                    </h4>
+                    <p class="text-[var(--color-text)] mb-6 text-sm">
+                        En nuestras redes compartimos tips de bienestar, nuestros procesos artesanales y lanzamientos.
+                    </p>
+
+                    <div class="flex space-x-6 justify-start">
+                        <a href="https://instagram.com/tuusuario" target="_blank" aria-label="Instagram"
+                            class="social-icon transition duration-300 rounded-full flex items-center justify-center shadow-md">
+                            <img width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png"
+                                alt="instagram-new" />
+                        </a>
+                        <a href="https://facebook.com/tupagina" target="_blank" aria-label="Facebook"
+                            class="social-icon transition duration-300 rounded-full flex items-center justify-center shadow-md">
+                            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100"
+                                viewBox="0 0 48 48">
+                                <path fill="#039be5" d="M24 5A19 19 0 1 0 24 43A19 19 0 1 0 24 5Z"></path>
+                                <path fill="#fff"
+                                    d="M26.572,29.036h4.917l0.772-4.995h-5.69v-2.73c0-2.075,0.678-3.915,2.619-3.915h3.119v-4.359c-0.548-0.074-1.707-0.236-3.897-0.236c-4.573,0-7.254,2.415-7.254,7.917v3.323h-4.701v4.995h4.701v13.729C22.089,42.905,23.032,43,24,43c0.875,0,1.729-0.08,2.572-0.194V29.036z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="mt-16 border-gray-200">
+
+            <div class="mt-16 max-w-4xl mx-auto">
+                <h3 class="text-3xl font-serif-custom text-[var(--color-primary)] mb-8 font-black text-center">
+                    Preguntas Frecuentes (FAQ)
+                </h3>
+                <div class="space-y-4">
+                    <details class="p-4 bg-[var(--color-secondary)] rounded-lg shadow-sm">
+                        <summary
+                            class="font-bold text-[var(--color-text)] cursor-pointer hover:text-[var(--color-primary)] transition">
+                            ¿Hacen envíos a todo el país?
+                        </summary>
+                        <p class="mt-2 text-sm text-gray-700">
+                            Sí, realizamos envíos a nivel nacional a través de [Nombre del Transportista]. Puedes
+                            verificar el costo y tiempo de entrega ingresando tu código postal al finalizar la compra.
+                        </p>
+                    </details>
+                    <details class="p-4 bg-[var(--color-secondary)] rounded-lg shadow-sm">
+                        <summary
+                            class="font-bold text-[var(--color-text)] cursor-pointer hover:text-[var(--color-primary)] transition">
+                            ¿Son sus productos 100% naturales y libres de crueldad?
+                        </summary>
+                        <p class="mt-2 text-sm text-gray-700">
+                            Absolutamente. Nuestra filosofía se basa en ingredientes **100% naturales**, **libres de
+                            sulfatos, parabenos y químicos**, y **nunca** probamos en animales. Creemos en el bienestar
+                            holístico para ti y el planeta.
+                        </p>
+                    </details>
+                    <details class="p-4 bg-[var(--color-secondary)] rounded-lg shadow-sm">
+                        <summary
+                            class="font-bold text-[var(--color-text)] cursor-pointer hover:text-[var(--color-primary)] transition">
+                            ¿Qué métodos de pago aceptan?
+                        </summary>
+                        <p class="mt-2 text-sm text-gray-700">
+                            Aceptamos tarjetas de crédito/débito (Visa, Mastercard), PayPal, y transferencias bancarias
+                            directas.
+                        </p>
+                    </details>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-[var(--color-primary)] text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-4 text-sm font-light">© 2025 Luz Essentials. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
